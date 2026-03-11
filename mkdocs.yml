@@ -1,0 +1,11 @@
+site_name: "chatbotapp-12 Documentation"
+site_description: "Technical documentation for the chatbotapp-12 chatbot service"
+
+nav:
+  - Home: index.md
+
+plugins:
+  - techdocs-core
+
+extra_css:
+  - stylesheets/unisys.css

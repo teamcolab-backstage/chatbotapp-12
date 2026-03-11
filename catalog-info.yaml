@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: chatbotapp-12
+  title: "chatbotapp-12"
+  description: An LLM-powered chatbot application
+  tags: [ai, python, llamacpp, vllm, chatbot, streamlit]
+  annotations:
+    github.com/project-slug: testdemorepo/chatbotapp-12
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: chatbotapp-12
+    backstage.io/kubernetes-namespace: development
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/owner
+  system: app
